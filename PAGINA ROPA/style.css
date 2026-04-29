@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    border: border-box;
+}
+
+body {
+    margin: 10px;
+}
+
+#header {
+    top: 0;
+    left: 0;
+    display: flex;
+    background-color: #ffffff;
+    height: 80px;
+    align-items: center;
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+}
+
+#navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-family: "Oswald", sans-serif;
+    font-size: 18px;
+    color: black;
+    position: relative;
+}
+
+#navbar li a:hover {
+    color: #009ce4;
+    transition: 0.4s ease;
+}
+
+#navbar li a:after {
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:-5px;
+    transform:translateX(-50%);
+    width:0;
+    height:2px;
+    background:#25a4df;
+    transition:width 0.4s ease;
+}
+
+#navbar li a:hover::after,
+#navbar li a.active::after{
+    width:100%;
+}
+
+.logo2,
+.logo {
+    position: absolute;
+    top: -30px;
+    transform:translateX(-50%);
+    left: 50%;
+    width: 130px;
+    height: auto;
+}
+
+.logo {
+    opacity: 1;
+}
+
+.logo2 {
+    opacity: 0;
+}
+
+.logos:hover .logo {
+    opacity: 0;
+    transition: opacity 0.80s ease;
+}
+
+.logos:hover .logo2 {
+    opacity: 1;
+    transition: opacity 0.80s ease;
+}
+
+#headericons {
+    display: flex;
+    margin-left: auto;
+    padding: 40px;
+    gap: 10px;
+}
+
+.buscador {
+    padding-left: 15px;
+    position: absolute;
+    top: 30%;
+    right: 150px;
+    width: 150px;
+    height: 30px;
+    border-radius: 100px;
+    border: 0;
+    background-color: #eeeeee;
+    outline: none;
+}
+
+.buscador::placeholder {
+    font-family: "Oswald", sans-serif;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.buscador:hover::placeholder {
+    color: #303030;
+}
+
+.fa-solid,
+.fa-brands {
+    color: black;
+    font-size: 18px;
+    transition: color 0.4s ease;
+}
+
+.fa-solid:hover,
+.fa-brands:hover {
+    color: #25a4df;
+    font-size: 18px;
+}
+
+#mininavbar {
+    padding: 0px;
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    position: relative;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+
+#mininavbar li a {
+    color: black;
+    font-family: "Oswald", sans-serif;
+    text-decoration: none;
+    position: relative;
+    font-size: 16px;
+    margin-right: 20px;
+}   
+
+#mininavbar li a::before {
+    content:"";
+    position:absolute;
+    right:-20px;
+    top:50%;
+    transform:translateY(-50%);
+    width:1px;
+    height:14px;
+    background:#cfcfcf;
+}
+
+#mininavbar li:last-child a::before {
+    display:none;
+}
+
+#mininavbar li a:after {
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:-5px;
+    transform:translateX(-50%);
+    width:0;
+    height:1px;
+    background:#000000;
+    transition:width 0.4s ease;
+}
+
+#mininavbar li a:hover::after,
+#mininavbar li a.active::after{
+    width:100%;
+}
+
+.titulobuzos {
+    position: absolute;
+    top: -37px;
+    left: 2%;
+    font-family: "Oswald", sans-serif;
+    font-size: 30px;
+    font-weight: 450;
+    display: flex;
+    
+}
+
+#catalogo {
+    margin-top: 100px;
+    padding: 20px;
+    gap: 25px;
+    width:clamp(750px, 90%, 1000px);
+    position: relative;
+    left: 50%;
+    transform:translateX(-50%);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.producto {
+    aspect-ratio: 3 / 5;
+    background-color: #eeeeee;
+    transition: transform 0.4s ease;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.producto img{
+    width: 120%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.producto:hover {
+    transform: scale(1.09);
+}
+
+
+
+
